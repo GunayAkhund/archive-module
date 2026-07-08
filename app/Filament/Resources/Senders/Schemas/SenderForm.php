@@ -1,11 +1,11 @@
 <?php
 
-namespace App\Filament\Resources\SenediGonderens\Schemas;
+namespace App\Filament\Resources\Senders\Schemas;
 
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Schema;
 
-class SenediGonderenForm
+class SenderForm
 {
     public static function configure(Schema $schema): Schema
     {

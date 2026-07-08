@@ -11,7 +11,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('senedi_gonderens', function (Blueprint $table) {
+        Schema::create('senders', function (Blueprint $table) {
             $table->id();
             $table->string('name');
             $table->timestamps();
@@ -23,6 +23,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('senedi_gonderens');
+        Schema::dropIfExists('senders');
     }
 };

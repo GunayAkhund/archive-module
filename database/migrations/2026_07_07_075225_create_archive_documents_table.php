@@ -13,19 +13,19 @@ return new class extends Migration
     {
         Schema::create('archive_documents', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('senedi_gonderen_id')->constrained()->cascadeOnDelete();
-            $table->foreignId('document_type_id')->constrained()->cascadeOnDelete();
-            $table->string('daxilolma_N0')->nullable();
-            $table->date('daxilolma_tarixi')->nullable();
-            $table->string('senedin_N0')->nullable();
-            $table->date('senedin_tarixi')->nullable();
-            $table->string('gonderen_ad')->nullable();
-            $table->string('unvan')->nullable();
-            $table->text('mezmun')->nullable();
-            $table->foreignId('document_form_id')->constrained()->cascadeOnDelete();
-            $table->foreignId('archive_type_id')->constrained()->cascadeOnDelete();
-            $table->string('sehife_sayi');
-            $table->string('elave_sayi');
+            $table->foreignId('sender_id')->nullable()->constrained('senders')->nullOnDelete();
+            $table->foreignId('document_type_id')->nullable()->constrained('document_types')->nullOnDelete();
+            $table->string('incoming_N0')->nullable();
+            $table->date('incoming_date')->nullable();
+            $table->string('document_N0')->nullable();
+            $table->date('document_date')->nullable();
+            $table->string('adress')->nullable();
+            $table->text('subject')->nullable();
+            $table->foreignId('document_form_id')->nullable()->constrained('document_forms')->nullOnDelete();
+            $table->foreignId('archive_type_id')->nullable()->constrained('archive_types')->nullOnDelete();
+            $table->string('page_count')->nullable();
+            $table->string('attachment_count')->nullable();
+            $table->string('file')->nullable();
             $table->timestamps();
         });
     }
