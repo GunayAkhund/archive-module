@@ -8,25 +8,41 @@ use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Schema;
 
+use Filament\Forms\Components\Checkbox;
+
 class ArchiveDocumentForm
 {
     public static function configure(Schema $schema): Schema
     {
         return $schema
             ->components([
-                Select::make('sender_id')->relationship('sender', 'name')->required(),
-                Select::make('document_type_id')->relationship('documentType', 'name')->required(),
-                TextInput::make('incoming_N0')->required(),
-                DatePicker::make('incoming_date')->required(),
-                TextInput::make('document_N0')->required(),
-                DatePicker::make('document_date')->required(),
-                TextInput::make('adress')->required(),
-                TextInput::make('subject')->required(),
-                Select::make('document_form_id')->relationship('documentForm', 'name')->required(),
-                Select::make('archive_type_id')->relationship('archiveType', 'name')->required(),
-                TextInput::make('page_count')->required(),
-                TextInput::make('attachment_count')->required(),
-                FileUpload::make('file')->disk('public')->directory('archivefiles')->multiple()
+                Select::make('sender_id')->label('Sənədi göndərən')->relationship('sender', 'name')->required(),
+                Select::make('document_type_id')->label('Sənədin növü')->relationship('documentType', 'name')->required(),
+                TextInput::make('incoming_N0')->label('Şöbəyə daxilolma N0')->required(),
+                DatePicker::make('incoming_date')->label('Şöbəyə daxilolma tarixi')->required(),
+                TextInput::make('document_N0')->label('Sənədin N0')->required(),
+                DatePicker::make('document_date')->label('Sənədin tarixi')->required(),
+                TextInput::make('organization')->label('Sənədi göndərənin şəxsin/qurumun adı')->required(),
+                TextInput::make('adress')->label('Ünvan'),
+                TextInput::make('subject')->label('Qısa məzmun'),
+                Select::make('document_form_id')->label('Forması')->relationship('documentForm', 'name')->required(),
+                Select::make('archive_type_id')->label('Tipi')->relationship('archiveType', 'name')->required(),
+                TextInput::make('page_count')->label('Səhifələrin sayı'),
+                TextInput::make('attachment_count')->label('Əlavələrin sayı'),
+                Select::make('signature_id')->label('Dərkənarı imzalayan şəxs')->relationship('signature', 'name',),
+                Select::make('executive_department_id')->label('İcraçı şöbə')->relationship('executiveDepartment', 'name',),
+                Select::make('adressedPeople')
+    ->relationship('adressedPeople', 'name')
+    ->multiple()
+    ->searchable()
+    ->preload(),
+                Select::make('demand_id')->label('Tələb')->relationship('demand', 'name'),
+                DatePicker::make('last_date')->label('İcranın son günü'),
+                Select::make('result_id')->label('Nəticə')->relationship('result', 'name'),
+                DatePicker::make('result_date')->label('Nəticə tarixi'),
+                Checkbox::make('under_control')->label('Nəzarətə alınsın'),
+                TextInput::make('answer')->label('Cavab'),
+                FileUpload::make('file')->label('Sənədin Elektron kopyası')->disk('public')->directory('archivefiles'),
             ]);
     }
 }

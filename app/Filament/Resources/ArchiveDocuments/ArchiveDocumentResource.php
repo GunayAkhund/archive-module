@@ -16,6 +16,11 @@ use Filament\Tables\Table;
 
 class ArchiveDocumentResource extends Resource
 {
+    protected static ?string $navigationLabel = 'Arxiv sənədləri';
+
+protected static ?string $modelLabel = 'Arxiv sənədi';
+
+protected static ?string $pluralModelLabel = 'Arxiv sənədləri';
     protected static ?string $model = ArchiveDocument::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;

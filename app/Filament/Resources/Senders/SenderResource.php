@@ -16,6 +16,11 @@ use Filament\Tables\Table;
 
 class SenderResource extends Resource
 {
+    protected static ?string $navigationLabel = 'Sənədi göndərənlər';
+
+protected static ?string $modelLabel = 'Sənədi göndərən';
+
+protected static ?string $pluralModelLabel = 'Sənədi göndərənlər';
     protected static ?string $model = Sender::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;

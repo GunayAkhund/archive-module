@@ -16,6 +16,11 @@ use Filament\Tables\Table;
 
 class ArchiveTypeResource extends Resource
 {
+    protected static ?string $navigationLabel = 'Tiplər';
+
+protected static ?string $modelLabel = 'Tip';
+
+protected static ?string $pluralModelLabel = 'Tiplər';
     protected static ?string $model = ArchiveType::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;

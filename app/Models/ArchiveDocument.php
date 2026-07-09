@@ -3,7 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-
+use App\Models\AdressedPerson;
 class ArchiveDocument extends Model
 {
     protected $fillable = [
@@ -20,6 +20,12 @@ class ArchiveDocument extends Model
         'page_count',
         'attachment_count',
         'file',
+        'last_date',
+        'result_id',
+        'result_date',
+        'under_control_id',
+        'answer_id',
+        'organization_id',
     ];
 
     public function sender()
@@ -42,4 +48,33 @@ class ArchiveDocument extends Model
         return $this->belongsTo(ArchiveType::class);
     }
 
+    public function signature()
+    {
+        return $this->belongsTo(Signature::class);
+    }
+
+    public function demand()
+    {
+        return $this->belongsTo(Demand::class);
+    }
+
+    public function result()
+    {
+        return $this->belongsTo(Result::class);
+    }
+
+    public function executiveDepartment()
+    {
+        return $this->belongsTo(ExecutiveDepartment::class);
+    }
+
+    public function adressedPeople()
+{
+    return $this->belongsToMany(
+        AdressedPerson::class,
+        'archive_document_adressed_person',
+        'archive_document_id',
+        'adressed_person_id'
+    );
+}
 }

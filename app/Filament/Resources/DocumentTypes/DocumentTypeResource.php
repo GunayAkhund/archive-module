@@ -16,6 +16,11 @@ use Filament\Tables\Table;
 
 class DocumentTypeResource extends Resource
 {
+    protected static ?string $navigationLabel = 'Sənəd növləri';
+
+protected static ?string $modelLabel = 'Sənəd növü';
+
+protected static ?string $pluralModelLabel = 'Sənəd növləri';
     protected static ?string $model = DocumentType::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
