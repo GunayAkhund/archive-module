@@ -23,7 +23,7 @@ class ArchiveDocument extends Model
         'last_date',
         'result_id',
         'result_date',
-        'under_control_id',
+        'under_control',
         'answer_id',
         'organization_id',
     ];
