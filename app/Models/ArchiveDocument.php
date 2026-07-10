@@ -23,9 +23,9 @@ class ArchiveDocument extends Model
         'last_date',
         'result_id',
         'result_date',
-        'under_control_id',
-        'answer_id',
-        'organization_id',
+        'under_control',
+        'answer',
+        'organization',
     ];
 
     public function sender()

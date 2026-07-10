@@ -6,6 +6,7 @@ use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Tables\Columns\IconColumn;
+use Filament\Tables\Columns\Layout\Stack;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
 
@@ -26,10 +27,9 @@ class ArchiveDocumentsTable
                 TextColumn::make('incoming_date')->label('Şöbəyə Daxilolma Tarixi'),
                 TextColumn::make('document_N0')->label('Sənədin N0-si'),
                 TextColumn::make('document_date')->label('Sənədin tarixi'),
-                TextColumn::make('organization')->label('Sənədi göndərənin şəxsin/qurumun adı'),
                 TextColumn::make('documentForm.name')->label('Forması'),
                 TextColumn::make('archiveType.name')->label('Tipi'),
-            ])
+            ]) 
             ->filters([
                 //
             ])
@@ -38,7 +38,7 @@ class ArchiveDocumentsTable
         ->label('Ətraflı')
         ->icon('heroicon-o-eye')
         ->infolist([
-            TextEntry::make('organization')->label('Qurum'),
+            TextEntry::make('organization')->label('Sənədi göndərənin şəxsin/qurumun adı'),
             TextEntry::make('adress')->label('Ünvan'),
             TextEntry::make('subject')->label('Qısa məzmun'),
             TextEntry::make('page_count')->label('Səhifələrin sayı'),
