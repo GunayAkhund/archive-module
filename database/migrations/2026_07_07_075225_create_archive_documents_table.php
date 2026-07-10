@@ -44,7 +44,7 @@ return new class extends Migration
 
             $table->string('answer')->nullable();
 
-            $table->json('file')->nullable();
+            $table->string('file')->nullable();
 
             $table->timestamps();
         });

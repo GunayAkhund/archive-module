@@ -16,11 +16,11 @@ use Filament\Tables\Table;
 
 class SignatureResource extends Resource
 {
-    protected static ?string $navigationLabel = 'Dərkənarı imralayan şəxslər';
+    protected static ?string $navigationLabel = 'Dərkənarı imzalayan şəxslər';
 
-protected static ?string $modelLabel = 'Dərkənarı imralayan şəxs';
+protected static ?string $modelLabel = 'Dərkənarı imzalayan şəxs';
 
-protected static ?string $pluralModelLabel = 'Dərkənarı imralayan şəxslər';
+protected static ?string $pluralModelLabel = 'Dərkənarı imzalayan şəxslər';
     protected static ?string $model = Signature::class;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
