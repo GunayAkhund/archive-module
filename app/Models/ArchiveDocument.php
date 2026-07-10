@@ -24,8 +24,8 @@ class ArchiveDocument extends Model
         'result_id',
         'result_date',
         'under_control',
-        'answer_id',
-        'organization_id',
+        'answer',
+        'organization',
     ];
 
     public function sender()
