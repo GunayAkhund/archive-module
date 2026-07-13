@@ -23,7 +23,7 @@ protected static ?string $modelLabel = 'Tip';
 protected static ?string $pluralModelLabel = 'Tiplər';
     protected static ?string $model = ArchiveType::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = 'phosphor-equals';
 
     protected static ?string $recordTitleAttribute = 'name';
 

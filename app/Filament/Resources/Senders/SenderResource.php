@@ -23,7 +23,7 @@ protected static ?string $modelLabel = 'Sənədi göndərən';
 protected static ?string $pluralModelLabel = 'Sənədi göndərənlər';
     protected static ?string $model = Sender::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = 'phosphor-paper-plane-tilt';
 
     protected static ?string $recordTitleAttribute = 'name';
 

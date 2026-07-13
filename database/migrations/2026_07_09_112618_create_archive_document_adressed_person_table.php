@@ -15,11 +15,11 @@ return new class extends Migration
             $table->id();
 
     $table->foreignId('archive_document_id')
-        ->constrained()
+        ->constrained('archive_documents')
         ->cascadeOnDelete();
 
     $table->foreignId('adressed_person_id')
-        ->constrained()
+        ->constrained('adressed_people')
         ->cascadeOnDelete();
         });
     }

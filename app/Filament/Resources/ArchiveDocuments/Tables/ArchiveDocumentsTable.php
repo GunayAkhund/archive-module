@@ -29,7 +29,7 @@ class ArchiveDocumentsTable
                 TextColumn::make('document_date')->label('Sənədin tarixi'),
                 TextColumn::make('documentForm.name')->label('Forması'),
                 TextColumn::make('archiveType.name')->label('Tipi'),
-            ]) 
+            ])
             ->filters([
                 //
             ])
@@ -43,7 +43,7 @@ class ArchiveDocumentsTable
             TextEntry::make('subject')->label('Qısa məzmun'),
             TextEntry::make('page_count')->label('Səhifələrin sayı'),
             TextEntry::make('attachment_count')->label('Əlavələrin sayı'),
-            TextEntry::make('signature.name')->label('Dərkənarı imzalayan şəxs'),
+            TextEntry::make('signer.name')->label('Dərkənarı imzalayan şəxs'),
             TextEntry::make('executiveDepartment.name')->label('İcraçı şöbə'),
             TextEntry::make('adressedPeople.name')->label('Dərkənar ünvalanmış şəxslər')->badge()->separator(','),
             TextEntry::make('demand.name')->label('Tələb'),

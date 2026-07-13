@@ -23,7 +23,7 @@ protected static ?string $modelLabel = 'Nəticə';
 protected static ?string $pluralModelLabel = 'Nəticələr';
     protected static ?string $model = Result::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = 'phosphor-newspaper-clipping';
 
     protected static ?string $recordTitleAttribute = 'name';
 

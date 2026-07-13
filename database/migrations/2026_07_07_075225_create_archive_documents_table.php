@@ -32,17 +32,18 @@ return new class extends Migration
             $table->string('page_count')->nullable();
             $table->string('attachment_count')->nullable();
 
-            $table->foreignId('signature_id')->nullable()->constrained('signatures')->nullOnDelete();
+
             $table->foreignId('executive_department_id')->nullable()->constrained('executive_departments')->nullOnDelete();
             $table->foreignId('demand_id')->nullable()->constrained('demands')->nullOnDelete();
             $table->foreignId('result_id')->nullable()->constrained('results')->nullOnDelete();
+            $table->foreignId('signer_id')->nullable()->constrained('adressed_people')->nullOnDelete();
 
             $table->date('last_date')->nullable();
             $table->date('result_date')->nullable();
 
             $table->boolean('under_control')->default(false);
 
-            $table->string('answer')->nullable();
+            $table->text('answer')->nullable();
 
             $table->string('file')->nullable();
 

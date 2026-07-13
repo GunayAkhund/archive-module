@@ -23,7 +23,7 @@ protected static ?string $modelLabel = 'İcraçı şöbə';
 protected static ?string $pluralModelLabel = 'İcraçı şöbələr';
     protected static ?string $model = ExecutiveDepartment::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = 'phosphor-bank';
 
     protected static ?string $recordTitleAttribute = 'name';
 

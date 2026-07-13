@@ -14,6 +14,7 @@ return new class extends Migration
         Schema::create('adressed_people', function (Blueprint $table) {
             $table->id();
             $table->string('name');
+            $table->boolean('is_signer');
             $table->timestamps();
         });
     }

@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class AdressedPerson extends Model
 {
-    protected $fillable =['name',];
+    protected $fillable =['name','is_signer'];
 
     public function archiveDocuments()
 {

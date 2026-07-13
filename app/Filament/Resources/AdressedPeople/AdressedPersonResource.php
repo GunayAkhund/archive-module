@@ -23,7 +23,7 @@ protected static ?string $modelLabel = 'Dərkənarı ünvalanmış şəxs';
 protected static ?string $pluralModelLabel = 'Dərkənarı ünvalanmış şəxslər';
     protected static ?string $model = AdressedPerson::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = 'phosphor-person-arms-spread';
 
     protected static ?string $recordTitleAttribute = 'name';
 

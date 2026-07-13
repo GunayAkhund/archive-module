@@ -23,7 +23,7 @@ protected static ?string $modelLabel = 'Tələb';
 protected static ?string $pluralModelLabel = 'Tələblər';
     protected static ?string $model = Demand::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = 'phosphor-warning-octagon';
 
     protected static ?string $recordTitleAttribute = 'name';
 

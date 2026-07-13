@@ -23,7 +23,7 @@ protected static ?string $modelLabel = 'Sənəd növü';
 protected static ?string $pluralModelLabel = 'Sənəd növləri';
     protected static ?string $model = DocumentType::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = 'phosphor-floppy-disk-back';
 
     protected static ?string $recordTitleAttribute = 'name';
 

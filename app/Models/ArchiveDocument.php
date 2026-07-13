@@ -26,6 +26,8 @@ class ArchiveDocument extends Model
         'under_control',
         'answer',
         'organization',
+        'signer_id',
+
     ];
 
     public function sender()
@@ -48,10 +50,7 @@ class ArchiveDocument extends Model
         return $this->belongsTo(ArchiveType::class);
     }
 
-    public function signature()
-    {
-        return $this->belongsTo(Signature::class);
-    }
+
 
     public function demand()
     {
@@ -75,6 +74,12 @@ class ArchiveDocument extends Model
         'archive_document_adressed_person',
         'archive_document_id',
         'adressed_person_id'
-    );
+    );}
+
+    public function signer()
+{
+    return $this->belongsTo(AdressedPerson::class);
 }
+
+
 }

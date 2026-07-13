@@ -23,7 +23,7 @@ protected static ?string $modelLabel = 'Forma';
 protected static ?string $pluralModelLabel = 'Formalar';
     protected static ?string $model = DocumentForm::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = 'phosphor-table';
 
     protected static ?string $recordTitleAttribute = 'name';
 
