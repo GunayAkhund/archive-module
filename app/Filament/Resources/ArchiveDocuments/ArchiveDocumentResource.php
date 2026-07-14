@@ -30,6 +30,7 @@ protected static ?string $pluralModelLabel = 'Arxiv sənədləri';
     public static function form(Schema $schema): Schema
     {
         return ArchiveDocumentForm::configure($schema);
+
     }
 
     public static function table(Table $table): Table

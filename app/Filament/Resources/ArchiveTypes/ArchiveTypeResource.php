@@ -48,8 +48,8 @@ protected static ?string $pluralModelLabel = 'Tiplər';
     {
         return [
             'index' => ListArchiveTypes::route('/'),
-            'create' => CreateArchiveType::route('/create'),
-            'edit' => EditArchiveType::route('/{record}/edit'),
+            //'create' => CreateArchiveType::route('/create'),
+            //'edit' => EditArchiveType::route('/{record}/edit'),
         ];
     }
 }

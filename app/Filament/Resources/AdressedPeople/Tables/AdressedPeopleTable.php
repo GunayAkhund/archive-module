@@ -18,6 +18,7 @@ class AdressedPeopleTable
             ->columns([
                 TextColumn::make('name')->searchable()->sortable(),
                 IconColumn::make('is_signer')->boolean()->searchable()->sortable(),
+                IconColumn::make('status')->boolean()->searchable()->sortable(),
             ])
             ->filters([
                 //

@@ -16,6 +16,7 @@ class AdressedPersonForm
             ->components([
                 TextInput::make('name')->required(),
                 ToggleButtons::make('is_signer')->boolean()->inline()->default(true),
+                ToggleButtons::make('status')->boolean()->inline()->default(true),
                 // Checkbox::make('is_signer'),
                 // Toggle::make('is_signer')
             ]);

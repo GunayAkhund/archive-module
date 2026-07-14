@@ -48,8 +48,8 @@ protected static ?string $pluralModelLabel = 'Dərkənarı ünvalanmış şəxsl
     {
         return [
             'index' => ListAdressedPeople::route('/'),
-            'create' => CreateAdressedPerson::route('/create'),
-            'edit' => EditAdressedPerson::route('/{record}/edit'),
+            //'create' => CreateAdressedPerson::route('/create'),
+            //'edit' => EditAdressedPerson::route('/{record}/edit'),
         ];
     }
 }

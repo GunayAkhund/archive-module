@@ -48,8 +48,8 @@ protected static ?string $pluralModelLabel = 'Tələblər';
     {
         return [
             'index' => ListDemands::route('/'),
-            'create' => CreateDemand::route('/create'),
-            'edit' => EditDemand::route('/{record}/edit'),
+            //'create' => CreateDemand::route('/create'),
+            //'edit' => EditDemand::route('/{record}/edit'),
         ];
     }
 }

@@ -3,6 +3,7 @@
 namespace App\Filament\Resources\Senders\Schemas;
 
 use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\ToggleButtons;
 use Filament\Schemas\Schema;
 
 class SenderForm
@@ -12,6 +13,7 @@ class SenderForm
         return $schema
             ->components([
                 TextInput::make('name')->label('Sənədi göndərən')->required(),
+                ToggleButtons::make('status')->boolean()->inline()->default(true),
             ]);
     }
 }

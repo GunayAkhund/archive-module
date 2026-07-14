@@ -6,5 +6,12 @@ use Illuminate\Database\Eloquent\Model;
 
 class DocumentType extends Model
 {
-    protected $fillable =['name',];
+    protected $fillable =['name', 'status',];
+
+    protected function casts()
+    {
+        return [
+            'status' => 'boolean',
+        ];
+    }
 }

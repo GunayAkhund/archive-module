@@ -6,7 +6,15 @@ use Illuminate\Database\Eloquent\Model;
 
 class AdressedPerson extends Model
 {
-    protected $fillable =['name','is_signer'];
+    protected $fillable =['name','is_signer', 'status',];
+
+    protected function casts()
+    {
+        return [
+            'status' => 'boolean',
+            'is_signer' => 'boolean',
+        ];
+    }
 
     public function archiveDocuments()
 {

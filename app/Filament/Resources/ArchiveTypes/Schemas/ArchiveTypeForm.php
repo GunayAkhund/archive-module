@@ -3,6 +3,7 @@
 namespace App\Filament\Resources\ArchiveTypes\Schemas;
 
 use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\ToggleButtons;
 use Filament\Schemas\Schema;
 
 class ArchiveTypeForm
@@ -12,6 +13,7 @@ class ArchiveTypeForm
         return $schema
             ->components([
                 TextInput::make('name')->required(),
+                ToggleButtons::make('status')->boolean()->inline()->default(true),
             ]);
     }
 }

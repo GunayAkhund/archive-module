@@ -48,8 +48,8 @@ protected static ?string $pluralModelLabel = 'İcraçı şöbələr';
     {
         return [
             'index' => ListExecutiveDepartments::route('/'),
-            'create' => CreateExecutiveDepartment::route('/create'),
-            'edit' => EditExecutiveDepartment::route('/{record}/edit'),
+            //'create' => CreateExecutiveDepartment::route('/create'),
+            //'edit' => EditExecutiveDepartment::route('/{record}/edit'),
         ];
     }
 }

@@ -48,8 +48,8 @@ protected static ?string $pluralModelLabel = 'Formalar';
     {
         return [
             'index' => ListDocumentForms::route('/'),
-            'create' => CreateDocumentForm::route('/create'),
-            'edit' => EditDocumentForm::route('/{record}/edit'),
+            //'create' => CreateDocumentForm::route('/create'),
+            //'edit' => EditDocumentForm::route('/{record}/edit'),
         ];
     }
 }

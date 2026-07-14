@@ -48,8 +48,8 @@ protected static ?string $pluralModelLabel = 'Nəticələr';
     {
         return [
             'index' => ListResults::route('/'),
-            'create' => CreateResult::route('/create'),
-            'edit' => EditResult::route('/{record}/edit'),
+            // 'create' => CreateResult::route('/create'),
+            // 'edit' => EditResult::route('/{record}/edit'),
         ];
     }
 }

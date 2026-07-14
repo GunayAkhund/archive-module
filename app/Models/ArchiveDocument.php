@@ -30,6 +30,16 @@ class ArchiveDocument extends Model
 
     ];
 
+    protected function casts()
+    {
+        return [
+            'incoming_date' => 'date',
+            'document_date' => 'date',
+            'last_date' => 'date',
+            'result_date' => 'date',
+        ];
+    }
+
     public function sender()
     {
         return $this->belongsTo(Sender::class);
@@ -78,8 +88,9 @@ class ArchiveDocument extends Model
 
     public function signer()
 {
-    return $this->belongsTo(AdressedPerson::class);
-}
+    return $this->belongsTo(AdressedPerson::class);}
+
+
 
 
 }

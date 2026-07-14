@@ -48,8 +48,8 @@ protected static ?string $pluralModelLabel = 'Sənədi göndərənlər';
     {
         return [
             'index' => ListSenders::route('/'),
-            'create' => CreateSender::route('/create'),
-            'edit' => EditSender::route('/{record}/edit'),
+            //'create' => CreateSender::route('/create'),
+            //'edit' => EditSender::route('/{record}/edit'),
         ];
     }
 }

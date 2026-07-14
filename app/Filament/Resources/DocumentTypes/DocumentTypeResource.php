@@ -48,8 +48,8 @@ protected static ?string $pluralModelLabel = 'Sənəd növləri';
     {
         return [
             'index' => ListDocumentTypes::route('/'),
-            'create' => CreateDocumentType::route('/create'),
-            'edit' => EditDocumentType::route('/{record}/edit'),
+            //'create' => CreateDocumentType::route('/create'),
+            //'edit' => EditDocumentType::route('/{record}/edit'),
         ];
     }
 }
